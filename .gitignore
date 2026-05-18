@@ -1,0 +1,10 @@
+# Mengabaikan folder environment Python
+venv/
+__pycache__/
+*.pyc
+
+# Mengabaikan folder dependencies Node.js
+node_modules/
+
+# Mengabaikan file log
+*.log
